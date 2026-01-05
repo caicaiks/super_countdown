@@ -1,0 +1,57 @@
+<view class="container">
+  <block wx:if="{{isOffWork}}">
+    <view class="congrats-card">
+      <view class="emoji">🎉</view>
+      <view class="congrats-title">恭喜你下班啦</view>
+      <view class="congrats-desc">开始享受人生吧！</view>
+    </view>
+  </block>
+  <block wx:else>
+    <view class="timer-card">
+      <view class="timer-title">距离下班还有</view>
+      <view class="timer-display">{{remaining}}</view>
+    </view>
+  </block>
+
+  <view class="setting-section">
+    <picker mode="time" value="{{offWorkTime}}" start="00:00" end="23:59" bindchange="bindTimeChange">
+      <view class="picker-row">
+        <text class="picker-label">设置下班时间</text>
+        <view class="picker-value">
+          <text>{{offWorkTime}}</text>
+          <text class="arrow">></text>
+        </view>
+      </view>
+    </picker>
+  </view>
+
+  <!-- 节假日倒计时卡片 -->
+  <block wx:if="{{nextHoliday}}">
+    <view class="holiday-card">
+      <view class="holiday-header">
+        <text class="holiday-icon">🏖</text>
+        <text class="holiday-title">距离 {{nextHoliday.name}} 还有</text>
+      </view>
+      <view class="holiday-timer">
+        <view class="holiday-unit">
+          <text class="holiday-num">{{holidayDiff.days}}</text>
+          <text class="holiday-text">天</text>
+        </view>
+        <view class="holiday-unit">
+          <text class="holiday-num">{{holidayDiff.hours}}</text>
+          <text class="holiday-text">时</text>
+        </view>
+        <view class="holiday-unit">
+          <text class="holiday-num">{{holidayDiff.minutes}}</text>
+          <text class="holiday-text">分</text>
+        </view>
+        <view class="holiday-unit">
+          <text class="holiday-num">{{holidayDiff.seconds}}</text>
+          <text class="holiday-text">秒</text>
+        </view>
+      </view>
+      <view class="holiday-date">{{nextHoliday.date}}</view>
+    </view>
+  </block>
+
+</view>

@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+miniprogram_npm/
+npm-debug.log
+
+# Mac
+.DS_Store
+
+# WeChat Mini Program
+project.private.config.json
+sitemap.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/

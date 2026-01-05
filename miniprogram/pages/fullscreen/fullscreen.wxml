@@ -1,0 +1,4 @@
+<view class="container">
+  <view class="countdown-display">{{displayTime}}</view>
+  <view class="exit-btn" bindtap="exitFullscreen">退出全屏</view>
+</view>

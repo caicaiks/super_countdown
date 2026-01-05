@@ -1,0 +1,204 @@
+/* 全局背景 */
+page {
+  background-color: #EDEDED; /* WeUI Background Color */
+}
+
+.container {
+  padding: 32rpx;
+  box-sizing: border-box;
+}
+
+/* 顶部当前倒计时展示区 */
+.timer-display-area {
+  margin-bottom: 48rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300rpx;
+}
+
+.timer-display-placeholder {
+  margin-bottom: 48rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300rpx;
+  color: #888888; /* WeUI Secondary Text */
+  font-size: 34rpx;
+  font-weight: 500;
+}
+
+.active-timer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.timer-label {
+  font-size: 34rpx;
+  color: #353535; /* WeUI Main Text */
+  margin-bottom: 16rpx;
+  font-weight: 500;
+}
+
+.timer-digits {
+  font-size: 120rpx;
+  font-weight: 200;
+  color: #000000;
+  line-height: 1.2;
+  margin-bottom: 32rpx;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-actions {
+  display: flex;
+  gap: 32rpx;
+}
+
+.cancel-btn {
+  background: rgba(250, 81, 81, 0.1); /* WeUI Red opacity */
+  color: #FA5151; /* WeUI Red */
+  padding: 16rpx 48rpx;
+  border-radius: 8rpx; /* WeUI Radius */
+  font-size: 30rpx;
+  font-weight: 500;
+}
+
+/* 通用 Section 样式 */
+.section {
+  margin-bottom: 48rpx;
+}
+
+.section-header {
+  margin-bottom: 16rpx;
+  padding-left: 8rpx;
+}
+
+.fullscreen-switch {
+  display: flex;
+  align-items: center;
+}
+
+.switch-label {
+  font-size: 26rpx;
+  color: #888888;
+  margin-right: 8rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  color: #888888; /* WeUI Secondary Text */
+  font-weight: 400;
+}
+
+/* 预设网格 */
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24rpx;
+}
+
+.preset-card {
+  background: #FFFFFF;
+  border-radius: 12rpx; /* WeUI Radius */
+  padding: 32rpx 16rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 1rpx 3rpx rgba(0,0,0,0.02);
+}
+
+.preset-card:active {
+  background-color: #ECECEC; /* WeUI Active BG */
+}
+
+.preset-text {
+  font-size: 32rpx;
+  color: #07C160; /* WeUI Green */
+  font-weight: 500;
+}
+
+/* 添加预设卡片 */
+.add-card {
+  background: #FFFFFF;
+  border-radius: 12rpx; /* WeUI Radius */
+  padding: 24rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1rpx 3rpx rgba(0,0,0,0.02);
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #F7F7F7; /* WeUI Input BG */
+  border-radius: 8rpx;
+  padding: 12rpx 24rpx;
+  margin-right: 24rpx;
+}
+
+.time-input {
+  flex: 1;
+  font-size: 34rpx;
+  color: #000;
+  height: 48rpx;
+}
+
+.unit-toggle {
+  font-size: 28rpx;
+  color: #07C160; /* WeUI Green */
+  font-weight: 500;
+  padding-left: 16rpx;
+  border-left: 2rpx solid #E5E5E5;
+  margin-left: 16rpx;
+}
+
+.add-confirm-btn {
+  background: #07C160; /* WeUI Green */
+  border-radius: 8rpx; /* WeUI Radius */
+  padding: 16rpx 32rpx;
+  color: #FFFFFF;
+  font-size: 30rpx;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-confirm-btn:active {
+  background: #06AD56; /* WeUI Green Active */
+}
+
+/* 工具箱列表 */
+.tool-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.tool-card {
+  background: #FFFFFF;
+  border-radius: 12rpx; /* WeUI Radius */
+  padding: 32rpx;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 1rpx 3rpx rgba(0,0,0,0.02);
+}
+
+.tool-card:active {
+  background-color: #ECECEC;
+}
+
+.tool-icon {
+  font-size: 48rpx;
+  margin-right: 24rpx;
+}
+
+.tool-text {
+  font-size: 34rpx;
+  color: #000000;
+  font-weight: 400;
+}

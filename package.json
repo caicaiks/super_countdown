@@ -1,0 +1,10 @@
+{
+  "name": "fast-countdown-tool",
+  "version": "1.0.0",
+  "description": "A fast countdown tool miniprogram",
+  "scripts": {
+    "test": "node test/countdown_test.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

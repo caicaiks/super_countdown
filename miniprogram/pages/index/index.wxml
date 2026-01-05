@@ -1,0 +1,53 @@
+<view class="container">
+  
+  <!-- 当前倒计时展示区（类似iOS锁屏倒计时） -->
+  <view class="timer-display-area" wx:if="{{activeTimers.length > 0}}">
+    <block wx:for="{{activeTimers}}" wx:key="id">
+      <view class="active-timer-card">
+        <view class="timer-label">{{item.label}}</view>
+        <view class="timer-digits">{{item.display}}</view>
+        <view class="timer-actions">
+          <view class="cancel-btn" data-id="{{item.id}}" bindtap="removeTimer">取消</view>
+        </view>
+      </view>
+    </block>
+  </view>
+  <view class="timer-display-placeholder" wx:else>
+    <text>选择预设开始倒计时</text>
+  </view>
+
+  <!-- 预设列表区 -->
+  <view class="section">
+    <view class="section-header" style="display: flex; justify-content: space-between; align-items: center;">
+      <text class="section-title">预设</text>
+      <view class="fullscreen-switch">
+        <text class="switch-label">全屏模式</text>
+        <switch checked="{{isFullScreenMode}}" bindchange="toggleFullScreenMode" color="#07C160" style="transform: scale(0.7);"/>
+      </view>
+    </view>
+    <view class="preset-grid">
+      <block wx:for="{{presets}}" wx:key="seconds">
+        <view class="preset-card" data-seconds="{{item.seconds}}" bindtap="startFromPreset" bindlongpress="deletePreset">
+          <text class="preset-text">{{item.label}}</text>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <!-- 添加预设区 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">添加新预设</text>
+    </view>
+    <view class="add-card">
+      <view class="input-group">
+        <input class="time-input" type="number" placeholder="0" value="{{inputValue}}" bindinput="inputValueChange"/>
+        <view class="unit-toggle" bindtap="toggleUnit">{{inputUnit === 'minute' ? '分钟' : '秒'}}</view>
+      </view>
+      <view class="add-confirm-btn" bindtap="addPreset">
+        <text>添加</text>
+      </view>
+    </view>
+  </view>
+
+</view>
